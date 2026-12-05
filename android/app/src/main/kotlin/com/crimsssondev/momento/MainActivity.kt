@@ -1,4 +1,4 @@
-package com.example.momento
+package com.crimsssondev.momento
 
 import io.flutter.embedding.android.FlutterActivity
 

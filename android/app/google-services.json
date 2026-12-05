@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "101930721722",
+    "project_id": "momento-app-629da",
+    "storage_bucket": "momento-app-629da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101930721722:android:fe684c63cbae28566efd83",
+        "android_client_info": {
+          "package_name": "com.crimsssondev.momento"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "101930721722-jjo8tg9sdajieapto6ua6hdld3k39qsh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.crimsssondev.momento",
+            "certificate_hash": "0c95645e2a674e56f3627a74e3bc19e788adaa8b"
+          }
+        },
+        {
+          "client_id": "101930721722-1col4p0pgcpqc9b5dr0lg4u6996re6lf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFdEjb5A9GYCM7F2bXXfUC81Y8QQD-zXk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "101930721722-1col4p0pgcpqc9b5dr0lg4u6996re6lf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "101930721722-7jihugcfjv020mhpj427aamdh346u46f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.momento"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101930721722:android:eb78fa395aac6c7b6efd83",
+        "android_client_info": {
+          "package_name": "com.example.momento"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "101930721722-1col4p0pgcpqc9b5dr0lg4u6996re6lf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFdEjb5A9GYCM7F2bXXfUC81Y8QQD-zXk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "101930721722-1col4p0pgcpqc9b5dr0lg4u6996re6lf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "101930721722-7jihugcfjv020mhpj427aamdh346u46f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.momento"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
