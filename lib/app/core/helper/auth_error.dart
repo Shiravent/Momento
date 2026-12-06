@@ -4,11 +4,11 @@ abstract final class AuthError {
   /// Ubah error apa pun (terutama FirebaseAuthException) jadi teks yang
   /// bisa ditampilkan ke user.
   static String message(Object error) {
-    if (error is FirebaseAuthException) return fromCode(error.code);
+    if (error is FirebaseAuthException) return _fromCode(error.code);
     return 'Something went wrong. Please try again.';
   }
 
-  static String fromCode(String code) {
+  static String _fromCode(String code) {
     return switch (code) {
       // Register
       'email-already-in-use' => 'This email is already registered.',
