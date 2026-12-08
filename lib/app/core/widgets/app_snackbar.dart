@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-class AppSnackbar {
-  const AppSnackbar._();
+abstract final class AppSnackbar {
+  // const AppSnackbar._();
 
   static void success(
     String desc, {
@@ -22,6 +22,7 @@ class AppSnackbar {
       desc,
       icon: Icon(icon, color: const Color(0xFFFFFFFF)),
       backgroundColor: isTrue ? Colors.green : Colors.red,
+      colorText: Colors.white,
     );
   }
 }
