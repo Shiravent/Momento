@@ -110,6 +110,18 @@ class LoginView extends GetView<LoginController> {
                           icon: Icons.lock_outline_rounded,
                         ),
                       ),
+
+                      Align(
+                        alignment: AlignmentGeometry.centerLeft,
+                        child: TextButton(
+                          onPressed: () => Get.toNamed(Routes.FORGOT_PASSWORD),
+                          child: Text(
+                            'Forgot your password?',
+                            style: TextStyle(color: c.text),
+                          ),
+                        ),
+                      ),
+
                       const SizedBox(height: 24),
 
                       // Tombol login
