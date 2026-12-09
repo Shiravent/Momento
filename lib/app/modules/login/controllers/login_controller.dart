@@ -14,7 +14,7 @@ class LoginController extends GetxController {
 
   final isLoading = false.obs; // loading state
 
-  final isPasswordHidden = true.obs;
+  final isPasswordHidden = true.obs; // obscure pass state
 
   @override
   void onClose() {

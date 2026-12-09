@@ -5,8 +5,8 @@ import 'package:momento/app/routes/app_pages.dart';
 
 class HomeController extends GetxController {
   Future<void> signOutAccount() async {
-    await FirebaseAuth.instance.signOut();
-    await GoogleSignIn.instance.signOut();
+    // await FirebaseAuth.instance.signOut();
+    // await GoogleSignIn.instance.signOut();
     Get.offAllNamed(Routes.LOGIN);
   }
 }

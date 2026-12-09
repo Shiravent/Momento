@@ -14,6 +14,8 @@ class RegisterView extends GetView<RegisterController> {
     final c = AppColors.of(context);
 
     return Scaffold(
+      appBar: AppBar(),
+
       body: Center(
         child: Obx(() {
           if (controller.isLoading.value) {

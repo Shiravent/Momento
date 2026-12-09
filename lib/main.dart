@@ -1,3 +1,4 @@
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 
@@ -14,10 +15,12 @@ void main() async {
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   await GoogleSignIn.instance.initialize();
 
+  final isLoggedIn = FirebaseAuth.instance.currentUser != null;
+
   runApp(
     GetMaterialApp(
       title: "Momento",
-      initialRoute: AppPages.INITIAL,
+      initialRoute: isLoggedIn ? Routes.HOME : Routes.LOGIN,
       getPages: AppPages.routes,
       themeMode: ThemeMode.system,
       theme: ThemeData(textTheme: GoogleFonts.poppinsTextTheme()),
